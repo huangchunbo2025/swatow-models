@@ -1,0 +1,98 @@
+{
+  "collection": "Swatow · 沙洲与海风",
+  "website": "https://swatow.ai/models/",
+  "license": "MIT",
+  "edition": "1.0.0",
+  "models": [
+    {
+      "id": "C00",
+      "title": "汕头埠 · 两岸全景",
+      "english": "Swatow across the river",
+      "page": "https://swatow.ai/models/?item=C00",
+      "model": "models/C00/C00_swatow.ai.3mf",
+      "plate": "models/C00/C00_swatow.ai.jpg",
+      "mm": [
+        210.0,
+        180.0,
+        21.25
+      ],
+      "scaleDenominator": 28000,
+      "scaleAppliesTo": "plan",
+      "estimatedPlaGrams": 88.2,
+      "modelSHA256": "59cc08ff5de7e88b7603ba6cc6c7c0c944c645679595d309f92a78f4e06ed9e3",
+      "plateSHA256": "fea57c94ff2f5c722cb2d89f1fc18896040f7e351e3bebdddc1a8f56d4294097"
+    },
+    {
+      "id": "W01",
+      "title": "红头船 · 双帆",
+      "english": "Red-bowed junk",
+      "page": "https://swatow.ai/models/?item=W01",
+      "model": "models/W01/W01_swatow.ai.3mf",
+      "plate": "models/W01/W01_swatow.ai.jpg",
+      "mm": [
+        155.197,
+        46.969,
+        140.647
+      ],
+      "scaleDenominator": 150,
+      "scaleAppliesTo": "model",
+      "estimatedPlaGrams": 104.2,
+      "modelSHA256": "24c4e8b4b20da8a605cc42b50205104ecf9efed5c331d1834c1da84d02be49bc",
+      "plateSHA256": "5d5921c3fd910df03471147dc0717a43ea2dc2fea26b1f832b020171d2a5b45a"
+    },
+    {
+      "id": "JZ092",
+      "title": "小公园中山纪念亭",
+      "english": "Zhongshan Memorial Pavilion",
+      "page": "https://swatow.ai/models/?item=JZ092",
+      "model": "models/JZ092/JZ092_swatow.ai.3mf",
+      "plate": "models/JZ092/JZ092_swatow.ai.jpg",
+      "mm": [
+        126.033,
+        126.031,
+        120.162
+      ],
+      "scaleDenominator": 120,
+      "scaleAppliesTo": "model",
+      "estimatedPlaGrams": 169.7,
+      "modelSHA256": "b92714eed152e5654e6890119651435f6a8757d51b43e19ed1a9c9364c4c7803",
+      "plateSHA256": "13bce5c7c17e71e9c1a3f244efa9f2f4830e6d738baed14d390bef29128aa8aa"
+    },
+    {
+      "id": "JZ081",
+      "title": "南生百货大楼",
+      "english": "Nansheng Department Store",
+      "page": "https://swatow.ai/models/?item=JZ081",
+      "model": "models/JZ081/JZ081_swatow.ai.3mf",
+      "plate": "models/JZ081/JZ081_swatow.ai.jpg",
+      "mm": [
+        210.121,
+        102.936,
+        110.929
+      ],
+      "scaleDenominator": 250,
+      "scaleAppliesTo": "model",
+      "estimatedPlaGrams": 254.5,
+      "modelSHA256": "f4cf77bcd48570f5aef028365fd2b3645d4c69cf033b0e013dc21728ecc85e7c",
+      "plateSHA256": "56c2620e6b8803d57fdac6590e913c8db335096868725ed9a0d907d5cd2b49eb"
+    },
+    {
+      "id": "W21",
+      "title": "工夫茶 · 品字三杯",
+      "english": "Gongfu tea set",
+      "page": "https://swatow.ai/models/?item=W21",
+      "model": "models/W21/W21_swatow.ai.3mf",
+      "plate": "models/W21/W21_swatow.ai.jpg",
+      "mm": [
+        120.597,
+        86.428,
+        35.255
+      ],
+      "scaleDenominator": 4,
+      "scaleAppliesTo": "model",
+      "estimatedPlaGrams": 44.6,
+      "modelSHA256": "c8ac4affe84837c2b63e8e5b96abed957b33c6828d66fc7908602cfa9431954d",
+      "plateSHA256": "cdb3228f59c74d35b4ef39b7a40dc64aff181ab6f4878f1ff570f9effd88e225"
+    }
+  ]
+}
