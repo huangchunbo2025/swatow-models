@@ -1,37 +1,93 @@
-[**Explore the complete collection at swatow.ai →**](https://swatow.ai/models/) · [Watch the film](https://swatow.ai/#/film) · [简体中文](README.md)
+# Sand and Sea Breeze
 
-# Sand and Sea Breeze · Five models of historic Swatow
+[**Browse all 360 models**](https://swatow.ai/models/?lang=en) · [Watch the film](https://swatow.ai/?lang=en#/film) · [Chinese edition](README.md)
 
-Start with a relief of Shantou, once known as Swatow. Follow a junk into the port, climb the pavilion steps in Little Park, trace the curve of the department store and sit down for a cup of tea.
+A red-prowed junk leaves Swatow. A steamer brings a traveller home. Five printable scenes from the film take you from the harbour to the tea table.
 
-Each scene from the film comes with a printable 3MF model and an illustrated plate. Select the image to see the pavilion in the [official collection](https://swatow.ai/models/).
+**First print**　The [gongfu tea set](models/W21/README.en.md) uses the least filament. [Download the 3MF](https://github.com/huangchunbo2025/swatow-models/raw/v1.0.0/models/W21/W21_swatow.ai.3mf) and [open its four views](models/W21/W21_swatow.ai.en.jpg).
 
-[![Zhongshan Memorial Pavilion in Little Park](models/JZ092/JZ092_swatow.ai.jpg)](https://swatow.ai/models/?item=JZ092)
+## Five models
 
-## Choose a model
+| Print notes and views | Est. PLA | Download |
+|---|---:|---|
+| [**Gongfu tea set**](models/W21/README.en.md) | 44.6 g | [3MF](https://github.com/huangchunbo2025/swatow-models/raw/v1.0.0/models/W21/W21_swatow.ai.3mf) |
+| [**Red-prowed junk**](models/W01/README.en.md) | 104.2 g | [3MF](https://github.com/huangchunbo2025/swatow-models/raw/v1.0.0/models/W01/W01_swatow.ai.3mf) |
+| [**Zhongshan Memorial Pavilion**](models/JZ092/README.en.md) | 169.7 g | [3MF](https://github.com/huangchunbo2025/swatow-models/raw/v1.0.0/models/JZ092/JZ092_swatow.ai.3mf) |
+| [**Nansheng Department Store**](models/JZ081/README.en.md) | 254.5 g | [3MF](https://github.com/huangchunbo2025/swatow-models/raw/v1.0.0/models/JZ081/JZ081_swatow.ai.3mf) |
+| [**Swatow in relief**](models/C00/README.en.md) | 88.2 g | [3MF](https://github.com/huangchunbo2025/swatow-models/raw/v1.0.0/models/C00/C00_swatow.ai.3mf) |
 
-| Model and notes | Scale | Est. PLA | Files | Website |
-| --- | --- | --- | --- | --- |
-| [**Swatow across the river**](models/C00/) | 1∶28000 | 88 g | [3MF ↓](https://github.com/huangchunbo2025/swatow-models/raw/main/models/C00/C00_swatow.ai.3mf) · [JPG](models/C00/C00_swatow.ai.jpg) | [C00 ↗](https://swatow.ai/models/?item=C00) |
-| [**Red-bowed junk**](models/W01/) | 1∶150 | 104 g | [3MF ↓](https://github.com/huangchunbo2025/swatow-models/raw/main/models/W01/W01_swatow.ai.3mf) · [JPG](models/W01/W01_swatow.ai.jpg) | [W01 ↗](https://swatow.ai/models/?item=W01) |
-| [**Zhongshan Memorial Pavilion**](models/JZ092/) | 1∶120 | 170 g | [3MF ↓](https://github.com/huangchunbo2025/swatow-models/raw/main/models/JZ092/JZ092_swatow.ai.3mf) · [JPG](models/JZ092/JZ092_swatow.ai.jpg) | [JZ092 ↗](https://swatow.ai/models/?item=JZ092) |
-| [**Nansheng Department Store**](models/JZ081/) | 1∶250 | 254 g | [3MF ↓](https://github.com/huangchunbo2025/swatow-models/raw/main/models/JZ081/JZ081_swatow.ai.3mf) · [JPG](models/JZ081/JZ081_swatow.ai.jpg) | [JZ081 ↗](https://swatow.ai/models/?item=JZ081) |
-| [**Gongfu tea set**](models/W21/) | 1∶4 | 45 g | [3MF ↓](https://github.com/huangchunbo2025/swatow-models/raw/main/models/W21/W21_swatow.ai.3mf) · [JPG](models/W21/W21_swatow.ai.jpg) | [W21 ↗](https://swatow.ai/models/?item=W21) |
+**27 December 2026**　[Edition 1.0.0](https://github.com/huangchunbo2025/swatow-models/releases/tag/v1.0.0) · [All five original kits](https://github.com/huangchunbo2025/swatow-models/archive/refs/tags/v1.0.0.zip) · [English printing guide](PRINTING.en.md)
 
-For a small first print try **W21**. To see both banks of the river, choose **C00**. Its scale is horizontal and the terrain height is exaggerated. These five objects use different scales.
+The original kits include Chinese guide images. Every model page here has an English plate. Geometry and base layers have been checked digitally. Physical prints remain unverified.
 
-Open the 3MF in Bambu Studio. Select your P1S, nozzle and material. Keep the size at 100% and inspect the first layers, overhangs and supports. The underside is engraved **swatow.ai** to a depth of 0.60 mm. Filament values are digital estimates from the base models. These files have not been physically test printed.
+### Set up your P1S
 
-[Printing notes](PRINTING.md) · [Model metadata](CATALOG.json) · [SHA-256 checksums](SHA256SUMS)
+1. Open one 3MF as geometry in Bambu Studio. Use the model at 100%.
+2. Select your printer, plate, nozzle and filament. Start with a 0.4 mm nozzle and 0.20 mm layers.
+3. Preview supports and the recessed **swatow.ai** mark. Slice for your own printer. Display only. Keep clear of hot liquids, food and flames.
 
-## Further along the waterfront
+The reference PLA estimates include supports. Your slicer will give a more useful estimate for your own machine.
 
-See the [Taikoo steamer](https://swatow.ai/models/?item=W02), [Anping Road arcades](https://swatow.ai/models/?item=JZ061) and [charcoal stove with kettle](https://swatow.ai/models/?item=W20) at **[swatow.ai/models](https://swatow.ai/models/)**. The five files here are directly available. Downloading from the full website requires GitHub login and acceptance of MIT and of the public username listing. The website counts unique accounts using its own download service.
+## Explore the collection
 
-## License
+### Gongfu tea set · W21
 
-These models, plates and documents are available under [MIT](LICENSE). Keep the complete notice, including **swatow.ai**, in copies and substantial portions. The film, music, historical photographs and third-party archives are outside this release. These are scaled interpretations for display.
+The three cups form a triangle. Look down on the tea caddy, teapot and bent bamboo tongs.
 
-If you enjoyed the collection, use **Star** at the top of this repository to find it again.
+1∶4　·　44.6 g PLA　·　Check spout and tongs
 
-Copyright (c) 2026 swatow.ai (https://swatow.ai)
+[Print notes](models/W21/README.en.md) · [3MF](https://github.com/huangchunbo2025/swatow-models/raw/v1.0.0/models/W21/W21_swatow.ai.3mf) · [Guide image](models/W21/W21_swatow.ai.en.jpg) · [Catalogue](https://swatow.ai/models/?lang=en&item=W21)
+
+[![Gongfu tea set](models/W21/W21_swatow.ai.en.jpg)](models/W21/README.en.md)
+
+### Red-prowed junk · W01
+
+In the film a boy leaves the port aboard a red-bowed junk. The two battened sails, high stern and raised bow tell you which way the vessel is headed.
+
+1∶150　·　104.2 g PLA　·　Check sails and masts
+
+[Print notes](models/W01/README.en.md) · [3MF](https://github.com/huangchunbo2025/swatow-models/raw/v1.0.0/models/W01/W01_swatow.ai.3mf) · [Guide image](models/W01/W01_swatow.ai.en.jpg) · [Catalogue](https://swatow.ai/models/?lang=en&item=W01)
+
+[![Red-prowed junk](models/W01/W01_swatow.ai.en.jpg)](models/W01/README.en.md)
+
+### Zhongshan Memorial Pavilion · JZ092
+
+Several streets converge on this meeting place in Little Park. Eight pillars carry the three tiers of eaves. Stairs lead up from all four sides.
+
+1∶120　·　169.7 g PLA　·　Check three tiers of eaves
+
+[Print notes](models/JZ092/README.en.md) · [3MF](https://github.com/huangchunbo2025/swatow-models/raw/v1.0.0/models/JZ092/JZ092_swatow.ai.3mf) · [Guide image](models/JZ092/JZ092_swatow.ai.en.jpg) · [Catalogue](https://swatow.ai/models/?lang=en&item=JZ092)
+
+[![Zhongshan Memorial Pavilion](models/JZ092/JZ092_swatow.ai.en.jpg)](models/JZ092/README.en.md)
+
+### Nansheng Department Store · JZ081
+
+The curved façade follows the plaza. The two wings mark the entrances to the surrounding streets. Shops, a restaurant and a hotel once shared this building.
+
+1∶250　·　254.5 g PLA　·　Check arcade overhang
+
+[Print notes](models/JZ081/README.en.md) · [3MF](https://github.com/huangchunbo2025/swatow-models/raw/v1.0.0/models/JZ081/JZ081_swatow.ai.3mf) · [Guide image](models/JZ081/JZ081_swatow.ai.en.jpg) · [Catalogue](https://swatow.ai/models/?lang=en&item=JZ081)
+
+[![Nansheng Department Store](models/JZ081/JZ081_swatow.ai.en.jpg)](models/JZ081/README.en.md)
+
+### Swatow in relief · C00
+
+The river separates the dense blocks of the old port from the foothills of Queshi. The raised terrain and simplified rooflines make this a relief for display, with the horizontal scale given below.
+
+1∶28000*　·　88.2 g PLA　·　Check bed adhesion
+
+[Print notes](models/C00/README.en.md) · [3MF](https://github.com/huangchunbo2025/swatow-models/raw/v1.0.0/models/C00/C00_swatow.ai.3mf) · [Guide image](models/C00/C00_swatow.ai.en.jpg) · [Catalogue](https://swatow.ai/models/?lang=en&item=C00)
+
+[![Swatow in relief](models/C00/C00_swatow.ai.en.jpg)](models/C00/README.en.md)
+
+\* The scale of the relief applies in plan. Height is exaggerated to make the harbour legible. The models use different scales.
+
+## Downloads and licence
+
+The five designs here can be downloaded directly. [The full catalogue](https://swatow.ai/models/?lang=en) includes buildings, streets, objects, scenes and city sections. The website requires GitHub sign-in and acceptance of the MIT licence and public username listing before download. Its count includes only accounts issued downloads on the website.
+
+The [MIT licence](LICENSE) covers the five models, guide images and documentation here. Keep the complete copyright and permission notices, including **swatow.ai**, in copies and substantial portions. The film, soundtrack and historical sources have separate rights.
+
+[Catalogue data](CATALOG.json) · [Checksums](SHA256SUMS) · [Print reports](CONTRIBUTING.en.md)
+
+Star the repository to find it again. Copyright (c) 2026 swatow.ai (https://swatow.ai)
